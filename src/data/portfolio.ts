@@ -47,7 +47,7 @@ export const profile = {
   leetcode: "https://leetcode.com/priyankask/",
   portfolio: "",
   hackerrank: "https://www.hackerrank.com/profile/piyukadam74",
-  resume: "/Resume_Dec26.pdf",
+  resume: "/Resume_Dec26.pdf", 
   yearsOfExperience: `${yearsOfExperience}+ years`,
 };
 
