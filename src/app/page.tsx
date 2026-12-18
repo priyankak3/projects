@@ -5,7 +5,6 @@ import {
   Cloud,
   Code2,
   Database,
-  Download,
   ExternalLink,
   GitBranch,
   GraduationCap,
@@ -58,7 +57,7 @@ export default function Home() {
                   {item}
                 </a>
               ))}
-              <a href={profile.resume} download="resume.pdf" className="transition hover:text-[var(--text)]">
+              <a href={profile.resume} target="_blank" rel="noreferrer" className="transition hover:text-[var(--text)]">
                 Resume
               </a>
             </div>
@@ -96,9 +95,9 @@ export default function Home() {
                 <ChevronRight size={16} />
               </a>
 
-              <a href={profile.resume} download="resume.pdf" className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--panel)] px-5 py-3 text-sm font-medium text-[var(--text)] transition hover:opacity-90">
-                <Download size={16} />
-                Download Resume
+              <a href={profile.resume} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--panel)] px-5 py-3 text-sm font-medium text-[var(--text)] transition hover:opacity-90">
+                View Resume
+                <ExternalLink size={15} />
               </a>
             </div>
 
@@ -352,9 +351,9 @@ export default function Home() {
               </div>
 
               <div className="flex flex-col gap-3 sm:flex-row">
-                <a href={profile.resume} download="resume.pdf" className="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--text)] px-5 py-3 text-sm font-medium text-[var(--bg)] transition hover:opacity-90">
-                  <Download size={15} />
-                  Download resume
+                <a href={profile.resume} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--text)] px-5 py-3 text-sm font-medium text-[var(--bg)] transition hover:opacity-90">
+                  View resume
+                  <ExternalLink size={15} />
                 </a>
                 <a href={`mailto:${profile.email}`} className="inline-flex items-center justify-center gap-2 rounded-full border border-[var(--line)] bg-[var(--bg)] px-5 py-3 text-sm font-medium text-[var(--text)] transition hover:opacity-90">
                   <Mail size={15} />
